@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>BATALHA DO SESI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/Assets/css/style.css">
+  <!-- Fonte de grafite estilizada do Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="left-panel">
+      <!-- Imagem ou gradiente criativo como fundo -->
+      <div class="bg-overlay">
+        <h1 class="theme-title">Batalha do SESI</h1>
+        <p class="theme-desc">Um espaço para você rimar, se expressar e fazer parte da cultura hip hop. Preencha o formulário para participar do evento!</p>
+      </div>
+    </div>
+    <div class="right-panel">
+      <form class="hiphop-form">
+        <h2>Formulário de Inscrição</h2>
+        <p class="form-desc">Preencha os campos abaixo para se inscrever no evento.</p>
+
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+
+        <label for="nascimento">Data de Nascimento</label>
+        <input type="date" id="nascimento" name="nascimento" required>
+
+        <label for="categoria">Categoria</label>
+        <select id="categoria" name="categoria" required>
+          <option value="">Selecione</option>
+          <option value="mc">MC</option>
+          <option value="jurado">Jurado</option>
+          <option value="dj">DJ</option>
+        </select>
+
+        <fieldset>
+          <legend>Como ficou sabendo do evento?</legend>
+          <label><input type="radio" name="origem" value="instagram" required> Instagram</label>
+          <label><input type="radio" name="origem" value="amigos"> Amigos</label>
+          <label><input type="radio" name="origem" value="youtube"> YouTube</label>
+        </fieldset>
+
+        <label><input type="checkbox" name="termos" required> Aceito os termos e condições</label>
+
+        <label for="comentarios">Comentários ou descrição</label>
+        <textarea id="comentarios" name="comentarios" rows="3" placeholder="Deixe sua mensagem..."></textarea>
+
+        <button type="submit">Enviar inscrição</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
